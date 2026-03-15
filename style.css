@@ -490,7 +490,17 @@ nav a:hover {
     /* 1. MUNCULKAN KEMBALI LOGO AFILIASI DI HP */
     .logo-afiliasi { display: flex; gap: 10px; order: 2; margin-left: auto; margin-right: 15px; }
     .logo-afiliasi img { height: 32px !important; }
+    
+    /* PAKSA HEADER LANGSUNG MENGECIL DI HP (BIAR KAYA EFEK ANIMASI) */
+    header {
+        padding: 8px 15px !important; /* Jarak atas-bawah dibikin tipis */
+        height: auto !important;
+    }
 
+    /* KECILIN JUGA LOGO PARNAS CENTER UTAMA */
+    .logo img { 
+        height: 35px !important; 
+    }
     /* 2. RAPIKAN AREA HERO (TEKS & FOTO) DI HP */
     .hero { height: auto; padding-bottom: 60px; }
     .hero-container { flex-direction: column; gap: 30px; padding: 0 20px; }
